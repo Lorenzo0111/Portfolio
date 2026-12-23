@@ -174,6 +174,7 @@ export default function Reviews() {
 
         <div
           ref={deckRef}
+          data-snow-grab="off"
           className={`review-deck mt-10 max-w-2xl ${paused || drag !== null ? "is-paused" : ""} ${drag !== null ? "is-dragging" : ""}`}
           style={
             {

@@ -130,7 +130,7 @@ export default function Hero() {
       ref={ref}
       className="hero relative flex min-h-[calc(100svh-6rem)] items-center pb-16"
     >
-      <div className="hero-grid" aria-hidden />
+      <div className="hero-grid" data-snow="off" aria-hidden />
 
       <div className="home-col w-full">
         <div className="hero-copy">
