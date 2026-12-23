@@ -32,7 +32,7 @@ const privateOpenAI = createGatewayOpenAI({
 });
 
 export const chatModel = privateOpenAI("gpt-6-luna");
-export const guardModel = privateOpenAI("gpt-5-nano");
+export const guardModel = privateOpenAI("gpt-6-luna");
 
 export const translateDescription = async (
   description: string,
@@ -41,7 +41,7 @@ export const translateDescription = async (
   if (!description || description.length === 0) return description;
 
   const response = await generateText({
-    model: openai("gpt-5-nano"),
+    model: openai("gpt-6-luna"),
     prompt: `Translate the following description to "${locale}".
     
     Rules:
